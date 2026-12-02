@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,20,400;0,20,500;0,20,600;1,20,400;1,20,500;1,20,600&family=Manrope:wght@400;500;600;700&display=swap');
+/* Questyn site styles. Tokens, type and layout copied from /puzzleverse/style.css (the source of truth). */
+:root{color-scheme:light dark;--paper:#FAFAF8;--page:#EEEEEC;--surface:#FAFAF8;--ink:#17181C;--muted:#6E7079;--faint:#AEB0B6;--line:#DADAD7;--dots:rgba(23,24,28,.0492);--dot-fade:rgba(23,24,28,.0108);--puzzleverse:#3E6FD9;--puzzleverse-tint:#E4EBFB;--shelfsort:#2E7C84;--shelfsort-tint:#E1F0F1;--radius-card:8px;--radius-large:10px;--radius-board:12px}
+@media(prefers-color-scheme:dark){:root{--paper:#17181C;--page:#232428;--surface:#1D1E21;--ink:#FAFAF8;--muted:#B7B8BD;--faint:#85878F;--line:#34353A;--dots:rgba(250,250,248,.0287);--dot-fade:rgba(250,250,248,.0063);--puzzleverse:#8FAEF2;--puzzleverse-tint:rgba(62,111,217,.22);--shelfsort:#7CC4C9;--shelfsort-tint:rgba(46,124,132,.28)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:2rem}
+body{margin:0;background-color:var(--paper);background-image:radial-gradient(circle,var(--dots) 1px,var(--dot-fade) 1.3px,transparent 1.4px);background-size:14px 14px;color:var(--ink);font:1rem/1.65 'Manrope',sans-serif}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.wrap{width:min(1200px,calc(100% - 80px));margin:auto}
+.nav{min-height:100px;display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-block:1rem;border-bottom:1px solid var(--line)}
+.brand{font:italic 600 1.65rem/1.2 'Fraunces',Georgia,serif;letter-spacing:-.025em;display:inline-flex;align-items:center;gap:.65rem;white-space:nowrap}
+.brandmark{width:48px;height:48px;object-fit:contain;flex-shrink:0;border-radius:12px}.brand-period{margin-left:-.6rem}
+nav{display:flex;align-items:center;gap:1.75rem;font-size:.875rem}nav a,footer a{min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,footer a:hover,.text-link:hover{text-decoration:underline;text-underline-offset:5px}
+.platform{border:1px solid var(--line);border-radius:20px;padding:.5rem .875rem;display:inline-flex;align-items:center;gap:10px;font-size:.875rem;background:var(--paper);min-height:0}
+.platform img{display:block;flex-shrink:0}
+.eyebrow{font-size:.8125rem;font-weight:400;letter-spacing:.03em;margin:0 0 1.5rem;color:var(--muted)}
+h1,h2,h3,.closing p{font-family:'Fraunces',Georgia,serif;font-weight:500;font-optical-sizing:none}
+h1{font-size:clamp(3.5rem,6.5vw,5.5rem);letter-spacing:-.045em;line-height:1.08;margin:0 0 1.5rem}em{font-weight:500}
+h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.035em;line-height:1.2;margin:0}
+.intro{font-size:1.125rem;max-width:30rem;color:var(--muted);line-height:1.85;margin:0 0 2rem}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:2rem;background:var(--ink);color:var(--paper);border:1px solid var(--ink);padding:.95rem 1.35rem;min-height:48px;border-radius:var(--radius-card);font:600 .9375rem/1.5 'Manrope',sans-serif;transition:opacity .18s}
+.button:hover{opacity:.85}
+.button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.button.ghost:hover{opacity:1;border-color:var(--ink)}
+.hero{padding-block:5rem 4rem}.hero h1{max-width:52rem}
+.hero-note{display:flex;align-items:center;gap:.75rem;font-size:.875rem;color:var(--muted);margin-top:1.5rem}.short-line{width:24px;height:1px;background:var(--line)}
+/* Games */
+.games{padding-block:4rem 5rem;border-top:1px solid var(--line)}
+.section-heading{display:flex;justify-content:space-between;gap:2rem;align-items:end;margin-bottom:2.5rem}.section-heading .eyebrow{margin-bottom:1rem}
+.section-heading>p{color:var(--muted);margin:0;max-width:26rem}
+.game-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.game-card{min-width:0;padding:1.5rem;border:1px solid var(--line);border-radius:var(--radius-large);background:var(--surface);display:flex;flex-direction:column}
+.game-puzzleverse{--game:var(--puzzleverse);--tint:var(--puzzleverse-tint)}.game-shelfsort{--game:var(--shelfsort);--tint:var(--shelfsort-tint)}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.75rem;color:var(--muted)}
+.card-top .state{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:20px;background:var(--tint);color:var(--game);font-weight:600}
+.game-icon{width:88px;height:88px;border-radius:20px;display:block;margin:1.5rem 0 1.25rem}
+.game-card h3{font-size:2rem;letter-spacing:-.03em;line-height:1.2;margin:0 0 .75rem}
+.game-card p{color:var(--muted);line-height:1.75;margin:0 0 1.25rem}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.75rem}.tags span{font-size:.75rem;border:1px solid var(--line);border-radius:20px;padding:3px 8px;color:var(--muted)}
+.card-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.text-link{font-size:.875rem;color:var(--muted);min-height:44px;display:inline-flex;align-items:center;padding-inline:.25rem}
+/* Approach band */
+.approach{background:var(--page);border-block:1px solid var(--line)}
+.approach-inner{padding-block:4rem;display:grid;grid-template-columns:1fr 1fr;gap:6rem}.approach-copy{max-width:26rem;color:var(--muted);margin-top:1.5rem}
+.feature-list article{display:flex;gap:1.5rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}.feature-list article:first-child{padding-top:0}.feature-list article:last-child{border:0;padding-bottom:0}
+.feature-symbol{font-size:1.5rem;min-width:24px;line-height:1.3;color:var(--muted)}.feature-list h3{font:500 1.25rem 'Fraunces',serif;margin:0 0 .5rem}.feature-list p{color:var(--muted);line-height:1.8;margin:0}
+/* Closing + footer */
+.closing{text-align:center;padding-block:4rem}.closing .eyebrow{display:block;margin:0}
+.closing p{font-size:clamp(2.25rem,5vw,3.5rem);line-height:1.2;letter-spacing:-.035em;margin:1.5rem 0}.closing .note{font:400 .875rem 'Manrope',sans-serif;letter-spacing:0;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding-block:1.5rem;flex-wrap:wrap}
+footer .brand{font-size:1.4rem}footer .brandmark{width:40px;height:40px;border-radius:10px}footer>span,footer>a:not(.brand),footer .footer-links a{font-size:.8125rem;color:var(--muted)}
+.footer-links{display:flex;gap:1.5rem;flex-wrap:wrap}
+/* Policy pages */
+.doc{padding-block:4rem 5rem}.doc>*{max-width:46rem}
+.doc h1{font-size:clamp(2.75rem,6vw,4rem)}
+.doc .meta{color:var(--muted);font-size:.9375rem;margin:0 0 .5rem}
+.doc .lead{font-size:1.125rem;line-height:1.85;color:var(--muted);margin:2rem 0 0;padding-bottom:2.5rem;border-bottom:1px solid var(--line)}
+.doc h2{font-size:clamp(1.5rem,3vw,1.875rem);letter-spacing:-.025em;margin:2.75rem 0 .75rem}
+.doc p,.doc li{line-height:1.8}.doc ul{padding-left:1.25rem}.doc li{margin:.5rem 0}
+.doc a:not(.button){text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--faint);overflow-wrap:anywhere}.doc a:not(.button):hover{text-decoration-color:var(--ink)}
+.doc code{font-size:.9em;background:var(--page);padding:1px 6px;border-radius:4px}
+.contact-card{margin-top:1rem;padding:1.25rem 1.5rem;border:1px solid var(--line);border-radius:var(--radius-large);background:var(--surface)}.contact-card p{margin:0}
+@media(max-width:900px){.game-grid{grid-template-columns:1fr}.approach-inner{grid-template-columns:1fr;gap:2rem;padding-block:3rem}}
+@media(max-width:750px){.wrap{width:calc(100% - 40px)}.nav{gap:1rem;min-height:88px}.brand{font-size:1.4rem}.brandmark{width:40px;height:40px}nav{gap:1rem}.platform{display:none}.hero{padding-block:3rem}h1{font-size:clamp(3rem,10vw,4.5rem)}.section-heading{display:block}.section-heading>p{margin-top:1.5rem}.games{padding-block:3rem}.doc{padding-block:3rem}}
+@media(max-width:460px){.nav nav a.hide-sm{display:none}.game-card{padding:1.25rem}.button{gap:1rem}footer{gap:.75rem}footer>span{width:100%;order:4}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}

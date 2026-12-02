@@ -1,95 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#17181C">
-<meta name="description" content="Questyn makes small, calm puzzle games for Android: PuzzleVerse and Shelf Sort.">
-<title>Questyn — small puzzle games for Android</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317181C'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' font-weight='600' text-anchor='middle' fill='%23FAFAF8'%3EQ%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#FAFAF8;--surface:#FFFFFF;--ink:#17181C;--muted:#6E7079;--line:#DADAD7;--dots:rgba(23,24,28,.0492);--dot-fade:rgba(23,24,28,.0108);--accent:#E8630A;--pv:#3E6FD9;--ss:#2E7D80}
-@media(prefers-color-scheme:dark){:root{--paper:#17181C;--surface:#1D1E21;--ink:#FAFAF8;--muted:#B7B8BD;--line:#34353A;--dots:rgba(250,250,248,.0287);--dot-fade:rgba(250,250,248,.0063);--pv:#7FA0EC;--ss:#6FB9BB}}
-*{box-sizing:border-box}
-body{margin:0;background-color:var(--paper);background-image:radial-gradient(circle,var(--dots) 1px,var(--dot-fade) 1.3px,transparent 1.4px);background-size:14px 14px;color:var(--ink);font:1rem/1.65 'Manrope',system-ui,sans-serif}
-a{color:inherit}
-.wrap{max-width:760px;margin:0 auto;padding:0 22px}
-header{display:flex;align-items:center;justify-content:space-between;padding:28px 0}
-.brand{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.45rem;text-decoration:none;letter-spacing:-.01em}
-header nav a{font-weight:600;font-size:.95rem;text-decoration:none;color:var(--muted)}
-header nav a:hover{color:var(--ink)}
-.hero{padding:56px 0 40px}
-.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
-h1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:clamp(2.3rem,6vw,3.4rem);line-height:1.08;letter-spacing:-.02em;margin:0}
-h1 em{font-style:normal;color:var(--accent)}
-.lede{font-size:1.12rem;color:var(--muted);max-width:34em;margin:20px 0 0}
-h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.5rem;margin:0 0 18px}
-.games{display:grid;gap:16px;padding-bottom:48px}
-.game{display:grid;grid-template-columns:84px 1fr;gap:20px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
-.game img{width:84px;height:84px;border-radius:20px;display:block}
-.game h3{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.35rem;margin:0}
-.game p{margin:6px 0 12px;color:var(--muted)}
-.status{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);vertical-align:middle;margin-left:8px}
-.links{display:flex;flex-wrap:wrap;gap:10px}
-.links a{font-weight:600;font-size:.92rem;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
-.links a.primary{color:#fff;border-color:transparent}
-.pv .links a.primary{background:var(--pv)}
-.ss .links a.primary{background:var(--ss)}
-@media(prefers-color-scheme:dark){.links a.primary{color:#17181C}}
-.links a:not(.primary):hover{border-color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.92rem;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-footer a{font-weight:600}
-@media(max-width:520px){.game{grid-template-columns:64px 1fr;gap:16px;padding:18px}.game img{width:64px;height:64px;border-radius:16px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <a class="brand" href="/">Questyn</a>
-    <nav><a href="#games">Games</a></nav>
-  </header>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#17181C" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark"><meta name="description" content="Questyn makes small, calm puzzle games for Android: PuzzleVerse and Shelf Sort."><title>Questyn — Small puzzle games for Android.</title><link rel="icon" href="/questyn-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/questyn.css"></head>
+<body><header class="nav wrap"><a href="/" class="brand" aria-label="Questyn home"><img class="brandmark" src="/questyn-mark.svg" width="48" height="48" alt="">Questyn<span class="brand-period">.</span></a><nav aria-label="Main navigation"><a href="#games">The games</a><a class="hide-sm" href="#approach">How we make them</a><a href="mailto:syedijlalayub@gmail.com">Contact</a><span class="platform">Android <img src="/puzzleverse/android.svg" alt="" width="24" height="24"></span></nav></header>
+<main>
+<section class="hero wrap"><p class="eyebrow">AN INDEPENDENT ANDROID STUDIO</p><h1>Small puzzles,<br>made with <em>care.</em></h1><p class="intro">Questyn makes calm, thoughtful puzzle games for Android. No pressure and no clutter. Just a good puzzle and a little room to think.</p><a class="button" href="#games">Meet the games <span aria-hidden="true">↓</span></a><div class="hero-note"><span class="short-line"></span> Made by Syed Ijlal Ayub.</div></section>
 
-  <section class="hero">
-    <p class="eyebrow">Independent Android studio</p>
-    <h1>Small puzzle games,<br>made with <em>care.</em></h1>
-    <p class="lede">Questyn makes calm, thoughtful puzzle games for Android. No pressure and no clutter, just a good puzzle and a little room to think.</p>
-  </section>
+<section id="games" class="games wrap"><div class="section-heading"><div><p class="eyebrow">THE GAMES</p><h2>Two ways to<br>take a <em>breather.</em></h2></div><p>Each one is made to be picked up for a minute and put down without guilt.</p></div>
+<div class="game-grid">
+<article class="game-card game-puzzleverse"><div class="card-top"><span>01 / PUZZLE COLLECTION</span><span class="state">On Google Play</span></div><img class="game-icon" src="/puzzleverse/icon.svg" width="88" height="88" alt="PuzzleVerse icon"><h3>PuzzleVerse</h3><p>Four ways to think: Sudoku, LogiGrid, Cryptograms and LinkGrid, in one calm ink-and-paper collection.</p><div class="tags"><span>Sudoku</span><span>Nonogram</span><span>Cryptogram</span><span>Path puzzle</span></div><div class="card-links"><a class="button" href="https://play.google.com/store/apps/details?id=com.syedijlalayub.puzzleverse" target="_blank" rel="noopener">Get it on Google Play <span aria-hidden="true">↗</span></a><a class="text-link" href="/puzzleverse/">About the game</a><a class="text-link" href="/puzzleverse-privacy/">Privacy policy</a></div></article>
+<article class="game-card game-shelfsort"><div class="card-top"><span>02 / SORT PUZZLE</span><span class="state">Coming soon</span></div><img class="game-icon" src="/shelf-sort/icon.png" width="88" height="88" alt="Shelf Sort icon"><h3>Shelf Sort</h3><p>A cosy book-sorting puzzle. Sort every shelf by colour, one book at a time, with endless levels that are always solvable.</p><div class="tags"><span>Sorting</span><span>Endless levels</span><span>Colour-blind symbols</span></div><div class="card-links"><a class="text-link" href="/shelf-sort/privacy.html">Privacy policy</a></div></article>
+</div></section>
 
-  <section id="games">
-    <h2>Our games</h2>
-    <div class="games">
-      <article class="game pv">
-        <img src="/icon.svg" alt="PuzzleVerse icon">
-        <div>
-          <h3>PuzzleVerse <span class="status">Coming soon</span></h3>
-          <p>Four ways to think: Sudoku, LogiGrid, Cryptograms and LinkGrid, in one calm ink-and-paper collection.</p>
-          <div class="links">
-            <a class="primary" href="/puzzleverse/">Visit PuzzleVerse</a>
-            <a href="/puzzleverse-privacy/">Privacy policy</a>
-          </div>
-        </div>
-      </article>
-      <article class="game ss">
-        <img src="/shelf-sort/icon.png" alt="Shelf Sort icon">
-        <div>
-          <h3>Shelf Sort <span class="status">Coming soon</span></h3>
-          <p>A cosy book-sorting puzzle. Sort every shelf by colour, with endless levels and symbols for colour-blind players.</p>
-          <div class="links">
-            <a href="/shelf-sort/privacy.html">Privacy policy</a>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
+<section id="approach" class="approach"><div class="wrap approach-inner"><div><p class="eyebrow">HOW WE MAKE THEM</p><h2>Less noise.<br>More <em>puzzle.</em></h2><p class="approach-copy">Small games, made slowly, with the same care on every screen.</p></div><div class="feature-list"><article><span class="feature-symbol" aria-hidden="true">◷</span><div><h3>Play at your own pace</h3><p>No timers you didn't ask for. Pause, come back later and pick up where you left off.</p></div></article><article><span class="feature-symbol" aria-hidden="true">↶</span><div><h3>Fair, always</h3><p>Every puzzle can be solved. Hints and undo are there when you want them.</p></div></article><article><span class="feature-symbol" aria-hidden="true">◌</span><div><h3>Respectful of your data</h3><p>Progress stays on your device. Each game has a short, plain privacy policy.</p></div></article></div></div></section>
 
-  <footer>
-    <span>&copy; 2026 Questyn &middot; Syed Ijlal Ayub</span>
-    <span>Contact: <a href="mailto:syedijlalayub@gmail.com">syedijlalayub@gmail.com</a></span>
-  </footer>
-</div>
-</body>
-</html>
+<section class="closing wrap"><span class="eyebrow">QUESTIONS, IDEAS, A BUG?</span><p>Say <em>hello.</em></p><a class="button" href="mailto:syedijlalayub@gmail.com">syedijlalayub@gmail.com</a></section>
+</main>
+<footer class="wrap"><a href="/" class="brand"><img class="brandmark" src="/questyn-mark.svg" width="40" height="40" alt="">Questyn.</a><span>© 2026 Questyn · Syed Ijlal Ayub</span><div class="footer-links"><a href="/puzzleverse/">PuzzleVerse</a><a href="/shelf-sort/privacy.html">Shelf Sort privacy</a></div></footer>
+</body></html>
